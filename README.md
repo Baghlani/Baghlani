@@ -31,6 +31,7 @@ Full-stack engineer with 9+ years building real products end-to-end — combinin
 #### 🚀 Selected work
 
 - **Pfandbox** (Vienna) — *Technical lead* on a deposit-return logistics platform used by organizations like **UNICEF Austria** and **Caritas**. Built a multi-stop vehicle-routing engine, self-healing wallet reconciliation, concurrency-safe transactional APIs, and the offline-first driver & customer Flutter apps. _(private)_
+- **CGNation** — A well-known Iranian art & design platform. As one of two core engineers, I owned the architecture & roadmap and mentored the engineers who scaled the team. _(private)_
 - **Phonax** — Single-handedly built an entire e-commerce platform (Laravel + Next.js + Flutter + product design), now serving **~17,000 users**. → **[phonax.ir](https://phonax.ir)** _(code private)_
 - **NiniHub** — Real-time, token-streaming AI assistant (Laravel 12 + Next.js 16 / React 19) with a hand-built SSE→NDJSON pipeline and concurrency-safe, idempotent generation. _(private)_
 - **Confidentech** — Offline-first GPS fleet-tracking Flutter app: a stale-while-revalidate data layer, a resilient real-time WebSocket pipeline, and a payments suite. _(private)_
